@@ -1,6 +1,7 @@
 package digitalsign
 
 import (
+	"github.com/dev-digitalproject/go-simpp-library/enum"
 	"github.com/dev-digitalproject/go-simpp-library/pkg/digital-sign/digisign"
 )
 
