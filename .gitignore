@@ -1,0 +1,61 @@
+.idea
+tmp
+./temp*
+
+.env*
+!.env.example
+
+# macOS specific ignores
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Icon must end with two \r
+Icon
+
+.sonar
+
+# Thumbnails
+._*
+
+# Files that might appear in the root of a volume
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Directories potentially created on remote AFP share
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Go specific ignores
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+temp
+
+# Dependency directories
+vendor/
+
+# Go workspace file
+go.work
+
+# Ignore binary files
+bin
+
+# Added by goreleaser init:
+dist/
+
+
+# Added my testing local:
+internal/test
