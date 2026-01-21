@@ -1,7 +1,9 @@
 package main
 
-import "github.com/dev-digitalproject/go-simpp-library/packmath"
+import (
+	"github.com/dev-digitalproject/go-simpp-library/test"
+)
 
 func main() {
-	packmath.Run(10, 5)
+	test.Run(10, 5)
 }
