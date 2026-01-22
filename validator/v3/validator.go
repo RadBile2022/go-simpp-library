@@ -8,8 +8,8 @@ import (
 	"reflect"
 	"strings"
 
-	"github.com/dev-digitalproject/go-simpp-library/handling/v1"
 	"github.com/go-playground/validator/v10"
+	"github.com/radbile2022/go-simpp-library/handling/v1"
 )
 
 func Validate(v any) error {
