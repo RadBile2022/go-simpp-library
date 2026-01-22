@@ -1,4 +1,4 @@
-package v1
+package handling
 
 var (
 	ERR_UNKNOWN               = "ERR_UNKNOWN"

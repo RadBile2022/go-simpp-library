@@ -8,7 +8,7 @@ import (
 	"reflect"
 	"strings"
 
-	handling "github.com/dev-digitalproject/go-simpp-library/handling/v1"
+	"github.com/dev-digitalproject/go-simpp-library/handling/v1"
 	"github.com/go-playground/validator/v10"
 )
 
